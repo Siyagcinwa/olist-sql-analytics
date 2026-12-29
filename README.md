@@ -66,4 +66,6 @@ Only 3.0% of customers (2,801 of 93,358) placed a second order, so about 97% bou
 - "Repeat customer" means more than one delivered order. Some customers may simply not have returned yet within the two-year window.
 
 ## Dashboard / screenshots
-_Add images from `visuals/` here._
+<img width="1223" height="501" alt="dashboard" src="https://github.com/user-attachments/assets/0d4e540c-70d1-45d6-ab7d-d9c66dfaad31" />
+The dashboard was built in Power BI from the results of the SQL queries. The Power BI file is olist_dashboard.pbix.
+
