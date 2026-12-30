@@ -86,7 +86,3 @@ How the data was filtered, so the numbers can be reproduced:
 - Add year and category slicers to the dashboard.
 - Add data-quality checks (duplicates, missing values) and document the results.
   
-## Dashboard Screenshots
-
-![Olist dashboard](visuals/dashboard.png)
-
